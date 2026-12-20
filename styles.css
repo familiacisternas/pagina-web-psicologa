@@ -1,0 +1,91 @@
+/* ESTILOS PERSONALIZADOS PARA ESPACIO ARMONÍA */
+
+@layer utilities {
+    .text-balance {
+        text-wrap: balance;
+    }
+}
+
+/* Transiciones suaves */
+* {
+    scroll-behavior: smooth;
+}
+
+/* Animaciones sutiles */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+.animate-bounce-slow {
+    animation: float 4s ease-in-out infinite;
+}
+
+/* Estilos de las pestañas del Test Emocional Floral */
+.emotion-tab {
+    background-color: #FAF8F5;
+    border-color: #E7DFD5;
+    color: #4B5563;
+    cursor: pointer;
+    transition: all 0.25s ease-in-out;
+}
+
+.emotion-tab:hover {
+    background-color: #F3EFEA;
+    border-color: #9FBFA3;
+    color: #1D2E21;
+}
+
+.emotion-tab.active {
+    background-color: #E5EDE6;
+    border-color: #58815F;
+    color: #1D2E21;
+    box-shadow: 0 4px 12px rgba(88, 129, 95, 0.15);
+}
+
+/* Iconos de Acordeón FAQ */
+.faq-icon {
+    transition: transform 0.3s ease;
+}
+
+.faq-question.active .faq-icon {
+    transform: rotate(45deg);
+}
+
+/* Glassmorphism elegante */
+.glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(231, 223, 213, 0.6);
+}
+
+/* Pie de página (Footer) con alto contraste garantizado */
+footer, .site-footer {
+    background-color: #131F17 !important; /* Verde bosque muy oscuro */
+    color: #E5EDE6 !important;            /* Texto claro legible */
+    border-top: 1px solid #273E2B !important;
+}
+
+footer h4, .site-footer h4,
+footer span.font-serif, .site-footer span.font-serif {
+    color: #FFFFFF !important;
+}
+
+footer p, .site-footer p {
+    color: #D6E3D8 !important;
+}
+
+footer a, .site-footer a {
+    color: #E5EDE6 !important;
+}
+
+footer a:hover, .site-footer a:hover {
+    color: #FFFFFF !important;
+}
+
+

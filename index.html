@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bienpsico| Bienestar Psicológico - Adultos y Personas Mayores & Terapia con Flores de Bach</title>
+    <meta name="description" content="Psicoterapia integrativa que une la ciencia de la psicología clínica con la sutileza sanadora de las Flores de Bach. Sesiones online.">
+    
+    <!-- Fuentes Google: Playfair Display + Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS (CDN para prototipo y despliegue rápido y liviano) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        botanical: {
+                            50: '#F4F7F4',
+                            100: '#E5EDE6',
+                            200: '#C7DAC9',
+                            300: '#9FBFA3',
+                            500: '#58815F',
+                            600: '#43694A',
+                            700: '#345239',
+                            800: '#273E2B',
+                            900: '#1D2E21',
+                            950: '#131F17'
+                        },
+                        sand: {
+                            50: '#FAF8F5',
+                            100: '#F3EFEA',
+                            200: '#E7DFD5',
+                            300: '#D5C7B5',
+                            500: '#A9947D',
+                            800: '#544637'
+                        },
+                        blush: {
+                            50: '#FDF7F8',
+                            100: '#F9ECEE',
+                            300: '#E8BFCA',
+                            500: '#B87D8E'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-sand-50 text-gray-700 font-sans antialiased selection:bg-botanical-200 selection:text-botanical-900">
+
+    <!-- BARRA SUPERIOR INFORMATIVA -->
+    <div class="bg-botanical-900 text-botanical-100 text-xs py-2 px-4 text-center tracking-wide font-medium flex justify-center items-center gap-3">
+        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        <span>Agenda abierta para consultas | Modalidad Online</span>
+        <span class="hidden sm:inline opacity-40">•</span>
+        <a href="#contacto" class="underline hidden sm:inline hover:text-white transition">Solicita tu primera cita</a>
+    </div>
+
+    <!-- NAVEGACIÓN -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-sand-200 transition-all duration-300 shadow-sm" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- LOGO -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center font-serif text-2xl font-bold group-hover:bg-botanical-600 group-hover:text-white transition-all duration-300 shadow-inner">
+                        🌿
+                    </div>
+                    <div>
+                        <span class="font-serif text-xl sm:text-2xl font-bold text-botanical-900 block leading-tight">Bienpsico</span>
+                        <span class="text-[11px] uppercase tracking-widest text-sand-500 font-semibold block">Bienestar Psicológico - Adultos y Personas Mayores - Flores de Bach</span>
+                    </div>
+                </a>
+
+                <!-- LINKS DE NAVEGACIÓN (Desktop) -->
+                <nav class="hidden md:flex items-center space-x-7 text-sm font-medium text-gray-600">
+                    <a href="#enfoque" class="hover:text-botanical-600 transition">El Enfoque</a>
+                    <a href="#servicios" class="hover:text-botanical-600 transition">Servicios</a>
+                    <a href="#flores-bach" class="hover:text-botanical-600 transition">Terapia Floral</a>
+                    <a href="#evaluador" class="hover:text-botanical-600 transition">Test Floral</a>
+                    <a href="#sobre-mi" class="hover:text-botanical-600 transition">Sobre Mí</a>
+                    <a href="#faqs" class="hover:text-botanical-600 transition">Preguntas</a>
+                </nav>
+
+                <!-- BOTÓN CTA Y MENÚ MÓVIL -->
+                <div class="flex items-center gap-3">
+                    <a href="#contacto" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 rounded-full text-xs font-semibold tracking-wider uppercase text-white bg-botanical-600 hover:bg-botanical-700 shadow-md hover:shadow-lg transition-all duration-300 transform hover:-translate-y-0.5">
+                        Agendar Sesión
+                    </a>
+                    
+                    <!-- Botón Hamburguesa Móvil -->
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-gray-700 hover:text-botanical-700 focus:outline-none">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path id="menu-icon" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MENÚ MÓVIL DESPLEGABLE -->
+        <div id="mobile-menu" class="hidden md:hidden bg-sand-50 border-b border-sand-200 px-6 py-5 space-y-3">
+            <a href="#enfoque" class="block py-2 text-gray-700 font-medium hover:text-botanical-700">El Enfoque</a>
+            <a href="#servicios" class="block py-2 text-gray-700 font-medium hover:text-botanical-700">Servicios</a>
+            <a href="#flores-bach" class="block py-2 text-gray-700 font-medium hover:text-botanical-700">Terapia Floral</a>
+            <a href="#evaluador" class="block py-2 text-gray-700 font-medium hover:text-botanical-700">Test Emocional</a>
+            <a href="#sobre-mi" class="block py-2 text-gray-700 font-medium hover:text-botanical-700">Sobre Mí</a>
+            <a href="#faqs" class="block py-2 text-gray-700 font-medium hover:text-botanical-700">Preguntas Frecuentes</a>
+            <a href="#contacto" class="block w-full text-center py-3 mt-2 rounded-xl text-xs font-semibold tracking-wider uppercase text-white bg-botanical-600 hover:bg-botanical-700 shadow">
+                Agendar Sesión
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-32 bg-gradient-to-b from-sand-100/60 to-sand-50">
+        <!-- Elementos decorativos de fondo -->
+        <div class="absolute -top-24 -right-24 w-96 h-96 bg-botanical-200/40 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -left-32 w-80 h-80 bg-blush-100/60 rounded-full blur-2xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Columna Izquierda: Mensaje Principal -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-botanical-100 border border-botanical-200 text-botanical-800 text-xs font-semibold tracking-wide uppercase">
+                        <span> </span> Terapia Cognitiva Conductual, Transpersonal y Narrativa
+                    </div>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-botanical-900 leading-[1.15] font-semibold">
+                        Sana tu mente y <span class="italic text-botanical-600 font-normal">armoniza</span> tus emociones más profundas.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-light">
+                        Un espacio seguro, confidencial y sin desplazamientos.  Se combinan el rigor de la 
+                        <strong class="font-semibold text-gray-800">psicología clínica</strong> y equilibrio vibracional de las 
+                        <strong class="font-semibold text-gray-800">Flores de Bach</strong>. Acompañamiento en el proceso de depresión, ansiedad, duelo, autoestima, cambios de vida y búsqueda de paz interior.
+                    </p>
+
+                    <!-- Beneficios directos -->
+                    <div class="pt-2 flex flex-wrap justify-center lg:justify-start gap-4 text-xs font-medium text-gray-600">
+                        <span class="flex items-center gap-1.5 bg-white/80 px-3 py-2 rounded-lg border border-sand-200 shadow-sm">
+                            <svg class="w-4 h-4 text-botanical-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Fórmulas florales 100% personalizadas
+                        </span>
+                        <span class="flex items-center gap-1.5 bg-white/80 px-3 py-2 rounded-lg border border-sand-200 shadow-sm">
+                            <svg class="w-4 h-4 text-botanical-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Sesiones Online
+                        </span>
+                    </div>
+
+                    <!-- Botones de Acción -->
+                    <div class="pt-4 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+                        <a href="#contacto" class="w-full sm:w-auto inline-flex items-center justify-center px-8 py-3.5 rounded-full text-sm font-semibold tracking-wide uppercase text-white bg-botanical-600 hover:bg-botanical-700 shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-0.5">
+                            Solicitar primera cita
+                        </a>
+                        <a href="#evaluador" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 rounded-full text-sm font-medium text-botanical-900 bg-white border border-sand-200 hover:bg-sand-100 hover:border-sand-300 shadow-sm transition-all duration-300">
+                            Hacer test emocional gratuito 🌿
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Visual & Concepto -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md">
+                        <!-- Marco estético con imagen y card flotante -->
+                        <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
+                            <!-- Visual inspiracional de naturaleza / bienestar -->
+                            <div class="h-96 w-full bg-cover bg-center relative" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1200&auto=format&fit=crop');">
+                                <div class="absolute inset-0 bg-gradient-to-t from-botanical-950/80 via-transparent to-transparent"></div>
+                                <div class="absolute bottom-6 left-6 right-6 text-white">
+                                    <span class="text-xs uppercase font-semibold tracking-wider text-botanical-200">Equilibrio Holístico</span>
+                                    <p class="font-serif text-xl font-medium mt-1">"La salud depende de estar en armonía con nuestras almas."</p>
+                                    <span class="text-xs text-sand-200 mt-1 block">— Dr. Edward Bach</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card flotante interactiva -->
+                        <div class="absolute -bottom-6 -left-6 bg-white/95 backdrop-blur-md p-4 rounded-2xl shadow-xl border border-sand-200 flex items-center gap-4 max-w-xs animate-bounce-slow">
+                            <div class="w-12 h-12 rounded-xl bg-blush-100 text-blush-500 flex items-center justify-center text-2xl flex-shrink-0">
+                                💧
+                            </div>
+                            <div>
+                                <h4 class="text-xs font-bold text-gray-900 uppercase tracking-wider">Gotas de Serenidad</h4>
+                                <p class="text-xs text-gray-500 mt-0.5">Apoyo natural para regular la angustia, crisis de pánico, el insomnio y la fatiga mental.</p>
+                            </div>
+                        </div>
+
+                        <!-- Badge adicional -->
+                        <div class="absolute -top-5 -right-5 bg-botanical-600 text-white py-2 px-4 rounded-full text-xs font-semibold shadow-lg">
+                            Atención Adultos y Personas Mayores
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EL ENFOQUE: ¿POR QUÉ UNIR PSICOLOGÍA Y FLORES DE BACH? -->
+    <section id="enfoque" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Sinergia Terapéutica</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold mt-2">
+                    Dos disciplinas complementarias que potencian tú sanación
+                </h2>
+                <div class="w-16 h-1 bg-botanical-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-base leading-relaxed">
+                    A menudo, comprender conscientemente lo que nos ocurre no es suficiente para calmar la turbulencia emocional. 
+                    La integración de la psicología clínica y la terapia floral aborda tu experiencia desde todos sus planos.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pilar 1 -->
+                <div class="bg-sand-50 rounded-2xl p-8 border border-sand-200/80 hover:shadow-lg transition-all duration-300 hover:-translate-y-1">
+                    <div class="w-14 h-14 rounded-2xl bg-botanical-100 text-botanical-700 flex items-center justify-center text-2xl mb-6">
+                        🧠
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-botanical-900 mb-3">1. Psicología Clínica</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                        Espacio de análisis, reestructuración cognitiva y toma de conciencia. Identificamos patrones inconscientes, heridas del pasado, creencias limitantes y herramientas prácticas para tu vida diaria.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-1.5 font-medium border-t border-sand-200 pt-4">
+                        <li>• Comprensión de causas y detonantes</li>
+                        <li>• Gestión de pensamientos rumiantes</li>
+                        <li>• Desarrollo de resiliencia y límites sanos</li>
+                    </ul>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="bg-sand-50 rounded-2xl p-8 border border-sand-200/80 hover:shadow-lg transition-all duration-300 hover:-translate-y-1 relative">
+                    <div class="w-14 h-14 rounded-2xl bg-blush-100 text-blush-500 flex items-center justify-center text-2xl mb-6">
+                        🌸
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-botanical-900 mb-3">2. Terapia Floral de Bach</h3>
+                    <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                        Las 38 esencias florales descubiertas por el Dr. Bach actúan sobre los estados vibracionales del ánimo: miedo, incertidumbre, soledad, hipersensibilidad, desaliento y apego.
+                    </p>
+                    <ul class="text-xs text-gray-500 space-y-1.5 font-medium border-t border-sand-200 pt-4">
+                        <li>• 100% natural, sin efectos secundarios</li>
+                        <li>• Calma el sistema nervioso y la tensión</li>
+                    </ul>
+                </div>
+
+                <!-- Pilar 3 (La Sinergia) -->
+                <div class="bg-botanical-900 text-white rounded-2xl p-8 shadow-xl relative overflow-hidden group">
+                    <div class="absolute -right-8 -bottom-8 w-36 h-36 bg-botanical-700 rounded-full opacity-40 blur-xl group-hover:scale-125 transition-transform"></div>
+                    <div class="w-14 h-14 rounded-2xl bg-botanical-800 text-emerald-300 flex items-center justify-center text-2xl mb-6">
+                        ✨
+                    </div>
+                    <h3 class="font-serif text-xl font-bold text-white mb-3">3. La Fusión Terapéutica</h3>
+                    <p class="text-sm text-botanical-100/90 leading-relaxed mb-4">
+                        Las flores de Bach desarmonizan los bloqueos afectivos intensos, permitiendo que la persona asimile con mayor claridad, suavidad y rapidez los avances de la psicoterapia.
+                    </p>
+                    <ul class="text-xs text-botanical-200 space-y-1.5 font-medium border-t border-botanical-800 pt-4">
+                        <li>• Procesos de cambio más fluidos</li>
+                        <li>• Acompañamiento amoroso entre sesiones</li>
+                        <li>• Armonización integral de cuerpo, mente y alma</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS CLÍNICOS -->
+    <section id="servicios" class="py-20 bg-sand-100/70">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Nuestros Servicios</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold mt-2">
+                    Caminos terapéuticos adaptados a tu momento de vida
+                </h2>
+                <div class="w-16 h-1 bg-botanical-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-base">
+                    Cada ser humano es un universo único. Por ello, el tratamiento se ajusta a tus necesidades.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Servicio 1 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand-200 hover:border-botanical-300 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-botanical-600 uppercase tracking-wider mb-2">Modalidad Integral</div>
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Psicoterapia Clínica + Fórmula Floral</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Sesión psicológica profunda de 50-60 minutos + evaluación floral y preparación de tu frasco de esencias personalizadas para acompañar tus semanas de proceso.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">Ansiedad</span>
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">Depresión</span>
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200">Autoestima</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="text-xs font-bold text-botanical-700 uppercase tracking-wider flex items-center gap-1 hover:text-botanical-900">
+                        Consultar disponibilidad <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand-200 hover:border-botanical-300 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-botanical-600 uppercase tracking-wider mb-2">Enfoque Emocional</div>
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Gestión de Estrés & Burnout Laboral</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Para personas sobrecargadas por el trabajo, agotamiento físico o insomnio crónico. Desarrollamos límites saludables e incorporamos esencias como Olive, Elm y White Chestnut.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">Sobrecarga mental</span>
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200">Insomnio</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="text-xs font-bold text-botanical-700 uppercase tracking-wider flex items-center gap-1 hover:text-botanical-900">
+                        Consultar disponibilidad <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand-200 hover:border-botanical-300 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-botanical-600 uppercase tracking-wider mb-2">Transiciones Vitales</div>
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Duelo, Rupturas y Nuevos Comienzos</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Acompañamiento en momentos de separación, pérdida de seres queridos o cambios radicales de vida. Las esencias ayudan a sostener la pena sin anestesiarla, permitiendo una sana elaboración.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">Pérdidas</span>
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200">Crisis de edad</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="text-xs font-bold text-botanical-700 uppercase tracking-wider flex items-center gap-1 hover:text-botanical-900">
+                        Consultar disponibilidad <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand-200 hover:border-botanical-300 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-botanical-600 uppercase tracking-wider mb-2">Consulta Floral Específica</div>
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Consulta de Terapia Floral Exclusiva</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Ideal para quienes desean una sesión puntual centrada en el diagnóstico del estado anímico y la formulación precisa de un frasco de Flores de Bach personalizado.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">30 a 45 min</span>
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200">Fórmula de 30ml</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="text-xs font-bold text-botanical-700 uppercase tracking-wider flex items-center gap-1 hover:text-botanical-900">
+                        Consultar disponibilidad <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="bg-white rounded-2xl p-7 shadow-sm border border-sand-200 hover:border-botanical-300 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-botanical-600 uppercase tracking-wider mb-2">Terapia Online Internacional</div>
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Psicoterapia Online con Envío / Pauta Floral</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Atención por videollamada desde la comodidad de tu hogar. Te enviamos la fórmula a tu domicilio o te entregamos la receta exacta para prepararla en tu farmacia natural de confianza.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">Google Meet / Zoom</span>
+                            <span class="inline-block bg-sand-50 text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200">Flexible</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="text-xs font-bold text-botanical-700 uppercase tracking-wider flex items-center gap-1 hover:text-botanical-900">
+                        Consultar disponibilidad <span>&rarr;</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 6 (Emergencias y Rescate) -->
+                <div class="bg-gradient-to-br from-botanical-50 to-sand-100 rounded-2xl p-7 shadow-sm border-2 border-dashed border-botanical-300 flex flex-col justify-between">
+                    <div>
+                        <div class="text-xs font-bold text-botanical-700 uppercase tracking-wider mb-2">Intervención en Crisis</div>
+                        <h3 class="font-serif text-xl font-bold text-gray-900 mb-3">Protocolo de Rescate Emocional</h3>
+                        <p class="text-sm text-gray-600 leading-relaxed mb-4">
+                            Orientación rápida en momentos de pánico, exámenes, cirugías o noticias impactantes. Aplicación inmediata de *Rescue Remedy* y técnicas de anclaje respiratorio.
+                        </p>
+                        <div class="space-y-2 mb-6">
+                            <span class="inline-block bg-white text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200 mr-1">Calma urgente</span>
+                            <span class="inline-block bg-white text-gray-700 text-xs px-2.5 py-1 rounded border border-sand-200">Regulación vagal</span>
+                        </div>
+                    </div>
+                    <a href="#contacto" class="text-xs font-bold text-botanical-700 uppercase tracking-wider flex items-center gap-1 hover:text-botanical-900">
+                        Pedir orientación rápida <span>&rarr;</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ACERCA DE LAS FLORES DE BACH (SECCIÓN EDUCATIVA) -->
+    <section id="flores-bach" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                
+                <!-- Imagen / Gráfico -->
+                <div class="relative order-2 lg:order-1">
+                    <div class="rounded-3xl overflow-hidden shadow-xl border border-sand-200 bg-sand-50 p-3">
+                        <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&w=1000&auto=format&fit=crop" alt="Flores y naturaleza" class="rounded-2xl w-full h-[450px] object-cover">
+                    </div>
+                    <!-- Tarjeta flotante con datos -->
+                    <div class="absolute -bottom-6 right-6 bg-white p-5 rounded-2xl shadow-xl border border-sand-200 max-w-xs">
+                        <p class="text-xs font-bold text-botanical-700 uppercase">Reconocimiento OMS</p>
+                        <p class="text-xs text-gray-600 mt-1">
+                            La Organización Mundial de la Salud (OMS) reconoce desde 1976 las terapias florales como una medicina alternativa y complementaria segura.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contenido Informativo -->
+                <div class="order-1 lg:order-2 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Medicina de la Naturaleza</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold leading-tight">
+                        ¿Qué son las Flores de Bach y cómo actúan en tu bienestar?
+                    </h2>
+                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+                        El sistema floral fue creado en Inglaterra en la década de 1930 por el médico, bacteriólogo y patólogo 
+                        <strong class="font-medium text-gray-800">Dr. Edward Bach</strong>. Su postulado era simple pero revolucionario: 
+                        <em>tratar a la persona y no a la enfermedad</em>.
+                    </p>
+                    <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+                        Cada una de las 38 flores silvestres contiene una cualidad arquetípica positiva (coraje, esperanza, serenidad, templanza, compasión) que resuena con nuestras emociones bloqueadas, ayudando a transformarlas de manera sutil y sin efectos secundarios.
+                    </p>
+
+                    <!-- Lista de características clave -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                        <div class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
+                            <div>
+                                <h4 class="text-sm font-semibold text-gray-800">Inofensivas y Seguras</h4>
+                                <p class="text-xs text-gray-500">Aptas para niños, ancianos y embarazadas.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
+                            <div>
+                                <h4 class="text-sm font-semibold text-gray-800">Sin Adicción</h4>
+                                <p class="text-xs text-gray-500">No generan dependencia ni tolerancia química.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
+                            <div>
+                                <h4 class="text-sm font-semibold text-gray-800">Catalizador Psíquico</h4>
+                                <p class="text-xs text-gray-500">Aceleran la toma de consciencia en consulta.</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <span class="w-6 h-6 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center text-xs font-bold flex-shrink-0">✓</span>
+                            <div>
+                                <h4 class="text-sm font-semibold text-gray-800">Fórmula Individualizada</h4>
+                                <p class="text-xs text-gray-500">Nunca hay dos fórmulas exactamente iguales.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TEST INTERACTIVO: EXPLORADOR EMOCIONAL DE FLORES DE BACH -->
+    <section id="evaluador" class="py-20 bg-gradient-to-b from-botanical-50 to-sand-100">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Herramienta Interactiva</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold mt-2">
+                    ¿Qué emoción está predominando en ti hoy?
+                </h2>
+                <div class="w-16 h-1 bg-botanical-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-sm sm:text-base">
+                    Selecciona tu sentir actual para descubrir qué esencias florales tradicionales del Dr. Bach se asocian a este estado y cómo la psicología clínica te acompaña a transformarlo.
+                </p>
+            </div>
+
+            <!-- Contenedor del Test -->
+            <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xl border border-sand-200">
+                
+                <!-- Selector de Estados -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-8" id="emotion-buttons">
+                    <button data-emotion="ansiedad" class="emotion-tab active px-4 py-3 rounded-xl border text-xs sm:text-sm font-semibold text-left transition flex flex-col items-start gap-1">
+                        <span class="text-xl">🌪️</span>
+                        <span>Ansiedad y Pensamientos Incesantes</span>
+                    </button>
+                    <button data-emotion="agotamiento" class="emotion-tab px-4 py-3 rounded-xl border text-xs sm:text-sm font-semibold text-left transition flex flex-col items-start gap-1">
+                        <span class="text-xl">🔋</span>
+                        <span>Agotamiento y Desánimo Total</span>
+                    </button>
+                    <button data-emotion="inseguridad" class="emotion-tab px-4 py-3 rounded-xl border text-xs sm:text-sm font-semibold text-left transition flex flex-col items-start gap-1">
+                        <span class="text-xl">🤔</span>
+                        <span>Baja Autoestima, Miedos e Inseguridad</span>
+                    </button>
+                    <button data-emotion="duelo" class="emotion-tab px-4 py-3 rounded-xl border text-xs sm:text-sm font-semibold text-left transition flex flex-col items-start gap-1">
+                        <span class="text-xl">💔</span>
+                        <span>Duelo, Culpa y Tristeza Profunda</span>
+                    </button>
+                </div>
+
+                <!-- Resultado Dinámico del Test -->
+                <div id="emotion-result" class="bg-sand-50 rounded-2xl p-6 sm:p-8 border border-sand-200 transition-all duration-300">
+                    <!-- Se rellena vía script.js -->
+                </div>
+
+                <!-- Nota aclaratoria -->
+                <div class="mt-6 text-center">
+                    <p class="text-xs text-gray-500">
+                        * Este selector es pedagógico e ilustrativo. En consulta se realiza una entrevista clínica completa para diseñar tu preparado exacto.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EL PROCESO: CÓMO TRABAJAMOS JUNTOS -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Paso a Paso</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold mt-2">
+                    Tu viaje hacia la serenidad en 4 etapas
+                </h2>
+                <div class="w-16 h-1 bg-botanical-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
+                <!-- Paso 1 -->
+                <div class="text-center md:text-left space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-botanical-600 text-white font-bold flex items-center justify-center mx-auto md:mx-0 shadow-md">
+                        1
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-gray-900">Contacto y Valoración</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                        Se coordina tú primera sesión online. Conversamos sobre tú motivo de consulta y expectativas de la terapia psicológica.
+                    </p>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="text-center md:text-left space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-botanical-600 text-white font-bold flex items-center justify-center mx-auto md:mx-0 shadow-md">
+                        2
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-gray-900">Sesión Clínica & Mapa</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                        Se explota tú historia vital, los bloqueos emocionales actuales y las metas terapéuticas a corto y mediano plazo.
+                    </p>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="text-center md:text-left space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-botanical-600 text-white font-bold flex items-center justify-center mx-auto md:mx-0 shadow-md">
+                        3
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-gray-900">Fórmula Floral Exclusiva</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                        Se seleccionan las esencias exactas para tu estado anímico, con las pautas de toma (N° de gotas y N° de veces al día).
+                    </p>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="text-center md:text-left space-y-3">
+                    <div class="w-12 h-12 rounded-full bg-botanical-600 text-white font-bold flex items-center justify-center mx-auto md:mx-0 shadow-md">
+                        4
+                    </div>
+                    <h3 class="font-serif text-lg font-bold text-gray-900">Seguimiento e Integración</h3>
+                    <p class="text-xs sm:text-sm text-gray-600 leading-relaxed">
+                        Evaluamos los avances, reajustamos la fórmula floral conforme florecen nuevas capas emocionales y consolidamos tus herramientas.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOBRE MÍ / TU TERAPEUTA -->
+    <section id="sobre-mi" class="py-20 bg-sand-100/50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Foto Profesional Cálida -->
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-sm rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
+                        <img src="assets/terapeuta.jpg" alt="Psicóloga Clínica y Terapeuta Floral" class="w-full h-[480px] object-cover object-top">
+                    </div>
+                    <div class="absolute -bottom-4 left-4 bg-botanical-900 text-white px-5 py-3 rounded-2xl shadow-lg text-xs">
+                        <span class="block font-semibold">Lic. Psicología Clínica - Reg.MINSAL N° 853768</span>
+                        <span class="text-botanical-200">Terapeuta Floral Certificada - Reg.AGTF N° 954</span>
+                    </div>
+                </div>
+
+                <!-- Biografía y Filosofía -->
+                <div class="lg:col-span-7 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Tu Acompañante de Proceso</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold">
+                        "Creo en una psicología compasiva que mira a la persona completa, no solo a sus síntomas."
+                    </h2>
+                    
+                    <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                        Hola, bienvenido/a a este espacio. La formación y práctica en <strong>Psicología Clínica</strong>, me llevó a comprender que la mente racional no siempre puede calmar por sí sola las tormentas del corazón.
+                    </p>
+                    <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                        Descubrir la <strong>Terapia Floral de Edward Bach</strong> transformó mi forma de acompañar: descubrí una herramienta sutil, amorosa y profundamente efectiva para aliviar los nudos emocionales que la palabra a veces tarda en desatar.
+                    </p>
+                    <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
+                        Mi compromiso contigo es brindarte una escucha libre de juicio, confidencial, basada en la evidencia científica y enriquecida con la sabiduría de la naturaleza.
+                    </p>
+
+                    <div class="pt-2 grid grid-cols-2 gap-4 border-t border-sand-200">
+                        <div>
+                            <span class="font-serif text-2xl font-bold text-botanical-700 block">+8</span>
+                            <span class="text-xs text-gray-500 font-medium">Años de experiencia en consulta clínica</span>
+                        </div>
+                        <div>
+                            <span class="font-serif text-2xl font-bold text-botanical-700 block">+600</span>
+                            <span class="text-xs text-gray-500 font-medium">Fórmulas personalizadas elaboradas con éxito</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Voces de Quienes Han Sanado</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold mt-2">
+                    Testimonios de Pacientes
+                </h2>
+                <div class="w-16 h-1 bg-botanical-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Testimonio 1 -->
+                <div class="bg-sand-50 rounded-2xl p-7 border border-sand-200 flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-sm mb-3">★★★★★</div>
+                        <p class="text-sm text-gray-600 italic leading-relaxed mb-4">
+                            "Llegué con ataques de pánico y mucha resistencia a tomar psicofármacos. La combinación de la terapia hablada con las gotas florales me dio un ancla de serenidad increíble. Mejoró ampliamente mi calidad de sueño."
+                        </p>
+                    </div>
+                    <div class="border-t border-sand-200 pt-3">
+                        <span class="text-xs font-bold text-gray-800 block">Camila V.</span>
+                        <span class="text-[11px] text-gray-500">Sesiones Online (Ansiedad generalizada)</span>
+                    </div>
+                </div>
+                <!-- Testimonio 2 -->
+                <div class="bg-sand-50 rounded-2xl p-7 border border-sand-200 flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-sm mb-3">★★★★★</div>
+                        <p class="text-sm text-gray-600 italic leading-relaxed mb-4">
+                            "Tras una ruptura muy dolorosa sentía un vacío desgarrador. Las sesiones me ayudaron a entender mis apegos y la fórmula floral fue como una caricia en los momentos de mayor tristeza. La calidez del espacio es única."
+                        </p>
+                    </div>
+                    <div class="border-t border-sand-200 pt-3">
+                        <span class="text-xs font-bold text-gray-800 block">Martín G.</span>
+                        <span class="text-[11px] text-gray-500">Sesión Presencial (Proceso de Duelo)</span>
+                    </div>
+                </div>
+
+                <!-- Testimonio 3 -->
+                <div class="bg-sand-50 rounded-2xl p-7 border border-sand-200 flex flex-col justify-between">
+                    <div>
+                        <div class="text-amber-400 text-sm mb-3">★★★★★</div>
+                        <p class="text-sm text-gray-600 italic leading-relaxed mb-4">
+                            "El nivel de autoexigencia y el síndrome del impostor me tenían exhausta. Aprender a poner límites y tomar esencias como Hornbeam y Elm me devolvió la energía vital y la claridad mental."
+                        </p>
+                    </div>
+                    <div class="border-t border-sand-200 pt-3">
+                        <span class="text-xs font-bold text-gray-800 block">Sofía R.</span>
+                        <span class="text-[11px] text-gray-500">Sesiones Online (Burnout profesional)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PREGUNTAS FRECUENTES (FAQS) -->
+    <section id="faqs" class="py-20 bg-sand-100/60">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Dudas Comunes</span>
+                <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold mt-2">
+                    Preguntas Frecuentes
+                </h2>
+                <div class="w-16 h-1 bg-botanical-500 mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="space-y-4" id="faq-accordion">
+                
+                <!-- FAQ 1 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-question w-full px-6 py-4 text-left font-serif text-base font-semibold text-gray-900 flex justify-between items-center hover:bg-sand-50 transition">
+                        <span>¿Las Flores de Bach tienen efectos secundarios o contraindicaciones?</span>
+                        <span class="faq-icon text-botanical-600 font-bold text-xl">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4 text-xs sm:text-sm text-gray-600 hidden leading-relaxed border-t border-sand-100 pt-3">
+                        No. Al ser preparados vibracionales naturales y no contener principios químicos agresivos, no poseen efectos secundarios, no generan adicción ni interfieren con medicamentos psicotrópicos o tratamientos médicos tradicionales. Son seguras para todas las edades.
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-question w-full px-6 py-4 text-left font-serif text-base font-semibold text-gray-900 flex justify-between items-center hover:bg-sand-50 transition">
+                        <span>¿Es obligatorio tomar flores si solo deseo terapia psicológica clínica?</span>
+                        <span class="faq-icon text-botanical-600 font-bold text-xl">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4 text-xs sm:text-sm text-gray-600 hidden leading-relaxed border-t border-sand-100 pt-3">
+                        En absoluto. La terapia es siempre un acuerdo conjunto. Si prefieres únicamente psicoterapia clínica sin esencias florales, trabajamos de esa forma. Las flores son una herramienta opcional que complementa y suaviza el camino.
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-question w-full px-6 py-4 text-left font-serif text-base font-semibold text-gray-900 flex justify-between items-center hover:bg-sand-50 transition">
+                        <span>¿Cómo funciona la Terapia Floral si tomo las sesiones de manera Online?</span>
+                        <span class="faq-icon text-botanical-600 font-bold text-xl">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4 text-xs sm:text-sm text-gray-600 hidden leading-relaxed border-t border-sand-100 pt-3">
+                        Realizamos la sesión por videollamada con total privacidad. Al finalizar la sesión se acuerda el envío del frasco personalizado, cuyo costo es asumido por el paciente (según ubicación geográfica), o se extiende una receta digital precisa para que lo preparen en cualquier farmacia homeopática o naturista.
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-question w-full px-6 py-4 text-left font-serif text-base font-semibold text-gray-900 flex justify-between items-center hover:bg-sand-50 transition">
+                        <span>¿Cuánto tiempo dura un frasco y cómo se toma la fórmula?</span>
+                        <span class="faq-icon text-botanical-600 font-bold text-xl">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4 text-xs sm:text-sm text-gray-600 hidden leading-relaxed border-t border-sand-100 pt-3">
+                        El frasco de 30 ml con gotero suele durar entre 3 y 4 semanas con la toma estándar recomendada: 4 gotas sublinguales, 4 veces al día (al despertar, antes del almuerzo, a media tarde y antes de dormir).
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-question w-full px-6 py-4 text-left font-serif text-base font-semibold text-gray-900 flex justify-between items-center hover:bg-sand-50 transition">
+                        <span>¿Cuál es la duración y frecuencia de las sesiones de psicoterapia?</span>
+                        <span class="faq-icon text-botanical-600 font-bold text-xl">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4 text-xs sm:text-sm text-gray-600 hidden leading-relaxed border-t border-sand-100 pt-3">
+                        Cada sesión tiene una duración de 50 a 60 minutos. Lo habitual es comenzar con una frecuencia semanal o quincenal, y luego espaciar los encuentros conforme alcances estabilidad y autonomía emocional.
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE CONTACTO / AGENDAR -->
+    <section id="contacto" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-sand-50 rounded-3xl border border-sand-200 p-8 sm:p-12 shadow-xl">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                    
+                    <!-- Información de Contacto -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Comienza Hoy</span>
+                        <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold leading-tight">
+                            Agenda tu primera consulta
+                        </h2>
+                        <p class="text-sm text-gray-600 leading-relaxed">
+                            Dar el primer paso suele ser el más difícil, pero estarás en un espacio de total contención, confidencialidad y empatía.
+                        </p>
+
+                        <div class="space-y-4 pt-4 text-xs sm:text-sm text-gray-700">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center font-bold">
+                                    📍
+                                </div>
+                                <div>
+                                    <span class="font-semibold block">Modalidad Disponible</span>
+                                    <span class="text-gray-500">Plataforma Online (Videollamada/Meet/Zoom)</span>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center font-bold">
+                                    💬
+                                </div>
+                                <div>
+                                    <span class="font-semibold block">WhatsApp Directo</span>
+                                    <a href="https://wa.me/56977143310?text=Hola,%20deseo%20información%20sobre%20las%20sesiones%20de%20psicología%20clínica%20y%20flores%20de%20Bach" target="_blank" class="text-botanical-700 underline font-medium hover:text-botanical-900">
+                                        +56 977143110 (para chatear)
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center font-bold">
+                                    ✉️
+                                </div>
+                                <div>
+                                    <span class="font-semibold block">Correo Electrónico</span>
+                                    <a href="mailto:luisa.cisternas@hotmail.com" class="text-botanical-700 underline font-medium hover:text-botanical-900">
+                                        luisa.cisternas@hotmail.com
+                                    </a>
+                                </div>
+                            </div>
+
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-full bg-botanical-100 text-botanical-700 flex items-center justify-center font-bold">
+                                    🕒
+                                </div>
+                                <div>
+                                    <span class="font-semibold block">Horarios de Atención</span>
+                                    <span class="text-gray-500">Lunes a Viernes de 09:00 a 20:00 hs</span>
+                                    <span class="text-gray-500"> y Sábados de 09:00 a 14:00 hs</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Formulario Interactivo -->
+                    <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-sand-200">
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Nombre completo *</label>
+                                    <input type="text" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Teléfono / WhatsApp *</label>
+                                    <input type="tel" required placeholder="+56 9 12345678" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Correo electrónico *</label>
+                                <input type="email" required placeholder="ejemplo@correo.com" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Modalidad de preferencia</label>
+                                    <select class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                        <option value="online">Online (Videollamada)</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Servicio de interés</label>
+                                    <select class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                        <option value="integral">Psicología Clínica + Flores de Bach</option>
+                                        <option value="psicologia">Solo Psicología Clínica</option>
+                                        <option value="flores">Solo Terapia Floral</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Cuéntame brevemente tu motivo de consulta</label>
+                                <textarea rows="3" placeholder="¿Cómo te sientes últimamente? ¿Qué te gustaría trabajar en este espacio?" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-botanical-600 hover:bg-botanical-700 shadow-md hover:shadow-lg transition-all duration-300">
+                                Enviar Solicitud de Consulta 🌿
+                            </button>
+                        </form>
+
+                        <!-- Mensaje de éxito simulado -->
+                        <div id="form-success" class="hidden mt-4 p-4 rounded-xl bg-botanical-100 border border-botanical-200 text-botanical-800 text-xs text-center font-medium">
+                            🌿 ¡Muchas gracias! Tu solicitud ha sido recibida con cariño. Te responderemos dentro de las próximas 24 horas hábiles.
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-botanical-950 text-botanical-100 py-14 border-t border-botanical-800 site-footer">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
+                
+                <div class="space-y-3 md:col-span-2">
+                    <span class="font-serif text-2xl font-bold text-white block">Espacio Armonía</span>
+                    <p class="text-sm text-botanical-100/90 leading-relaxed max-w-sm">
+                        Psicoterapia Clínica Integrativa & Terapia Floral de Bach. Cuidando tu salud mental con respeto, evidencia y la gentileza de la naturaleza.
+                    </p>
+                    <p class="text-xs text-botanical-200">
+                        Atención clínica con registro y matrícula profesional habilitante.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Navegación Rápida</h4>
+                    <ul class="text-sm space-y-2.5 text-botanical-100">
+                        <li><a href="#enfoque" class="hover:text-white hover:underline transition">El Enfoque Integrativo</a></li>
+                        <li><a href="#servicios" class="hover:text-white hover:underline transition">Servicios Terapéuticos</a></li>
+                        <li><a href="#flores-bach" class="hover:text-white hover:underline transition">Sobre las Flores de Bach</a></li>
+                        <li><a href="#evaluador" class="hover:text-white hover:underline transition">Test Floral Interactivo</a></li>
+                        <li><a href="#faqs" class="hover:text-white hover:underline transition">Preguntas Frecuentes</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-xs font-bold uppercase tracking-wider text-white mb-4">Compromiso Ético</h4>
+                    <p class="text-xs text-botanical-100/85 leading-relaxed mb-4">
+                        La terapia floral es complementaria y armónica. No sustituye tratamientos psiquiátricos o farmacológicos de urgencia, sino que los acompaña con calidez.
+                    </p>
+                    <span class="inline-flex items-center gap-1.5 text-xs text-emerald-200 bg-botanical-900 border border-botanical-700 px-3 py-1.5 rounded-lg font-medium shadow-sm">
+                        <span>🔒</span> Espacio Confidencial y Seguro
+                    </span>
+                </div>
+
+            </div>
+
+            <div class="border-t border-botanical-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-botanical-200 gap-4">
+                <p>© 2026 Espacio Armonía - Lic. Psicología Clínica & Terapia Floral. Todos los derechos reservados.</p>
+                <div class="flex space-x-6 text-xs text-botanical-200">
+                    <a href="#" class="hover:text-white underline transition">Aviso de Privacidad</a>
+                    <a href="#" class="hover:text-white underline transition">Términos de Atención</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a href="https://wa.me/56977143110?text=Hola!%20Visité%20tu%20web%20y%20me%20gustaría%20consultar%20por%20las%20sesiones%20de%20psicología%20y%20flores%20de%20Bach" 
+       target="_blank" 
+       rel="noopener noreferrer" 
+       aria-label="Contactar por WhatsApp"
+       class="fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-3.5 rounded-full shadow-2xl hover:bg-[#20ba5a] hover:scale-110 transition-all duration-300 flex items-center justify-center group">
+        <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+        </svg>
+        <span class="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-500 ease-in-out text-xs font-semibold px-0 group-hover:pl-2">
+            ¿Hablamos por WhatsApp?
+        </span>
+    </a>
+
+    <!-- SCRIPT PRINCIPAL -->
+    <script src="script.js"></script>
+</body>
+</html>
+
