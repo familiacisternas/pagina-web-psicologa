@@ -1,4 +1,4 @@
-// LÓGICA INTERACTIVA - ESPACIO ARMONÍA (PSICOLOGÍA & FLORES DE BACH)
+// LÓGICA INTERACTIVA - BIENPSICO (PSICOLOGÍA & FLORES DE BACH)
 
 document.addEventListener('DOMContentLoaded', () => {
 
@@ -191,18 +191,50 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
-    // 5. MANEJO DEL FORMULARIO DE CONTACTO
+    // 5. MANEJO DEL FORMULARIO DE CONTACTO (WEB3FORMS)
     const contactForm = document.getElementById('contact-form');
     const formSuccess = document.getElementById('form-success');
+    const formError = document.getElementById('form-error');
+    const submitBtn = document.getElementById('contact-submit');
 
     if (contactForm && formSuccess) {
-        contactForm.addEventListener('submit', (e) => {
+        contactForm.addEventListener('submit', async (e) => {
             e.preventDefault();
-            formSuccess.classList.remove('hidden');
-            contactForm.reset();
-            setTimeout(() => {
-                formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }, 100);
+            formSuccess.classList.add('hidden');
+            if (formError) formError.classList.add('hidden');
+
+            const originalText = submitBtn ? submitBtn.textContent : '';
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Enviando solicitud...';
+            }
+
+            try {
+                const formData = new FormData(contactForm);
+                const response = await fetch('https://api.web3forms.com/submit', {
+                    method: 'POST',
+                    headers: { 'Accept': 'application/json' },
+                    body: formData
+                });
+                const result = await response.json();
+
+                if (response.ok && result.success) {
+                    formSuccess.classList.remove('hidden');
+                    contactForm.reset();
+                    setTimeout(() => {
+                        formSuccess.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    }, 100);
+                } else if (formError) {
+                    formError.classList.remove('hidden');
+                }
+            } catch (err) {
+                if (formError) formError.classList.remove('hidden');
+            } finally {
+                if (submitBtn) {
+                    submitBtn.disabled = false;
+                    submitBtn.textContent = originalText;
+                }
+            }
         });
     }
 

@@ -3,8 +3,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienpsico| Bienestar Psicológico - Adultos y Personas Mayores & Terapia con Flores de Bach</title>
-    <meta name="description" content="Psicoterapia integrativa que une la ciencia de la psicología clínica con la sutileza sanadora de las Flores de Bach. Sesiones online.">
+    <title>Bienpsico | Psicología Clínica Online para Adultos y Personas Mayores &amp; Flores de Bach</title>
+    <meta name="description" content="Psicología clínica online para adultos y personas mayores combinada con Terapia Floral de Bach. Acompañamiento en ansiedad, depresión, duelo y bienestar emocional en Chile y el mundo.">
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Bienpsico - Psicología Clínica y Terapia Floral">
+    <link rel="canonical" href="https://www.bienpsico.cl/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+    <!-- Open Graph / Redes Sociales y WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_CL">
+    <meta property="og:url" content="https://www.bienpsico.cl/">
+    <meta property="og:site_name" content="Bienpsico">
+    <meta property="og:title" content="Bienpsico | Psicología Clínica Online &amp; Terapia con Flores de Bach">
+    <meta property="og:description" content="Psicoterapia integrativa online para adultos y personas mayores, acompañada de fórmulas personalizadas de Flores de Bach.">
+    <meta property="og:image" content="https://www.bienpsico.cl/assets/terapeuta.jpg">
+    <meta property="og:image:alt" content="Psicóloga Clínica y Terapeuta Floral en Bienpsico">
+
+    <!-- Twitter / X Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Bienpsico | Psicología Clínica Online &amp; Terapia con Flores de Bach">
+    <meta name="twitter:description" content="Psicoterapia integrativa online para adultos y personas mayores, acompañada de fórmulas personalizadas de Flores de Bach.">
+    <meta name="twitter:image" content="https://www.bienpsico.cl/assets/terapeuta.jpg">
+
+    <!-- Datos estructurados Schema.org (JSON-LD) para Google -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://www.bienpsico.cl/#organization",
+          "name": "Bienpsico",
+          "url": "https://www.bienpsico.cl/",
+          "image": "https://www.bienpsico.cl/assets/terapeuta.jpg",
+          "description": "Servicios de psicología clínica online para adultos y personas mayores integrados con Terapia Floral de Bach.",
+          "email": "mailto:luisa.cisternas@hotmail.com",
+          "telephone": "+56977143310",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Chile"
+          },
+          "availableLanguage": "es",
+          "serviceType": [
+            "Psicología Clínica Online",
+            "Psicoterapia para Adultos y Personas Mayores",
+            "Terapia Floral de Bach"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://www.bienpsico.cl/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Las Flores de Bach tienen efectos secundarios o contraindicaciones?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Al ser preparados vibracionales naturales y no contener principios químicos agresivos, no poseen efectos secundarios, no generan adicción ni interfieren con medicamentos psicotrópicos o tratamientos médicos tradicionales. Son seguras para todas las edades."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Es obligatorio tomar flores si solo deseo terapia psicológica clínica?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En absoluto. La terapia es siempre un acuerdo conjunto. Si prefieres únicamente psicoterapia clínica sin esencias florales, trabajamos de esa forma. Las flores son una herramienta opcional que complementa y suaviza el camino."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cómo funciona la Terapia Floral si tomo las sesiones de manera Online?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Realizamos la sesión por videollamada con total privacidad. Al finalizar la sesión se acuerda el envío del frasco personalizado, cuyo costo es asumido por el paciente (según ubicación geográfica), o se extiende una receta digital precisa para que lo preparen en cualquier farmacia homeopática o naturista."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuánto tiempo dura un frasco y cómo se toma la fórmula?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "El frasco de 30 ml con gotero suele durar entre 3 y 4 semanas con la toma estándar recomendada: 4 gotas sublinguales, 4 veces al día (al despertar, antes del almuerzo, a media tarde y antes de dormir)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuál es la duración y frecuencia de las sesiones de psicoterapia?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Cada sesión tiene una duración de 50 a 60 minutos. Lo habitual es comenzar con una frecuencia semanal o quincenal, y luego espaciar los encuentros conforme alcances estabilidad y autonomía emocional."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
     
     <!-- Fuentes Google: Playfair Display + Plus Jakarta Sans -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -829,53 +924,61 @@
 
                     <!-- Formulario Interactivo -->
                     <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-sand-200">
-                        <form id="contact-form" class="space-y-4">
+                        <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+                            <input type="hidden" name="access_key" value="6b7912e1-be3e-4520-bf37-8957647b476a">
+                            <input type="hidden" name="subject" value="Nueva solicitud de consulta desde Bienpsico.cl">
+                            <input type="hidden" name="from_name" value="Bienpsico Web">
+                            <input type="checkbox" name="botcheck" class="hidden" style="display: none;" tabindex="-1" autocomplete="off">
+
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Nombre completo *</label>
-                                    <input type="text" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                    <label for="contact-name" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Nombre completo *</label>
+                                    <input id="contact-name" name="name" type="text" required placeholder="Tu nombre" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
                                 </div>
                                 <div>
-                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Teléfono / WhatsApp *</label>
-                                    <input type="tel" required placeholder="+56 9 12345678" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                    <label for="contact-phone" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Teléfono / WhatsApp *</label>
+                                    <input id="contact-phone" name="telefono" type="tel" required placeholder="+56 9 12345678" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
                                 </div>
                             </div>
 
                             <div>
-                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Correo electrónico *</label>
-                                <input type="email" required placeholder="ejemplo@correo.com" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                <label for="contact-email" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Correo electrónico *</label>
+                                <input id="contact-email" name="email" type="email" required placeholder="ejemplo@correo.com" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
                             </div>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Modalidad de preferencia</label>
-                                    <select class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
-                                        <option value="online">Online (Videollamada)</option>
+                                    <label for="contact-modality" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Modalidad de preferencia</label>
+                                    <select id="contact-modality" name="modalidad" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                        <option value="Online (Videollamada)">Online (Videollamada)</option>
                                     </select>
                                 </div>
                                 <div>
-                                    <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Servicio de interés</label>
-                                    <select class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
-                                        <option value="integral">Psicología Clínica + Flores de Bach</option>
-                                        <option value="psicologia">Solo Psicología Clínica</option>
-                                        <option value="flores">Solo Terapia Floral</option>
+                                    <label for="contact-service" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Servicio de interés</label>
+                                    <select id="contact-service" name="servicio" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50">
+                                        <option value="Psicología Clínica + Flores de Bach">Psicología Clínica + Flores de Bach</option>
+                                        <option value="Solo Psicología Clínica">Solo Psicología Clínica</option>
+                                        <option value="Solo Terapia Floral">Solo Terapia Floral</option>
                                     </select>
                                 </div>
                             </div>
 
                             <div>
-                                <label class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Cuéntame brevemente tu motivo de consulta</label>
-                                <textarea rows="3" placeholder="¿Cómo te sientes últimamente? ¿Qué te gustaría trabajar en este espacio?" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50"></textarea>
+                                <label for="contact-message" class="block text-xs font-semibold uppercase tracking-wider text-gray-700 mb-1">Cuéntame brevemente tu motivo de consulta</label>
+                                <textarea id="contact-message" name="mensaje" rows="3" required placeholder="¿Cómo te sientes últimamente? ¿Qué te gustaría trabajar en este espacio?" class="w-full px-4 py-2.5 rounded-xl border border-sand-200 text-sm focus:outline-none focus:ring-2 focus:ring-botanical-500 bg-sand-50/50"></textarea>
                             </div>
 
-                            <button type="submit" class="w-full py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-botanical-600 hover:bg-botanical-700 shadow-md hover:shadow-lg transition-all duration-300">
+                            <button id="contact-submit" type="submit" class="w-full py-3.5 rounded-xl text-xs font-bold uppercase tracking-wider text-white bg-botanical-600 hover:bg-botanical-700 shadow-md hover:shadow-lg transition-all duration-300 disabled:opacity-60 disabled:cursor-not-allowed">
                                 Enviar Solicitud de Consulta 🌿
                             </button>
                         </form>
 
-                        <!-- Mensaje de éxito simulado -->
+                        <!-- Mensajes de estado del formulario -->
                         <div id="form-success" class="hidden mt-4 p-4 rounded-xl bg-botanical-100 border border-botanical-200 text-botanical-800 text-xs text-center font-medium">
-                            🌿 ¡Muchas gracias! Tu solicitud ha sido recibida con cariño. Te responderemos dentro de las próximas 24 horas hábiles.
+                            🌿 ¡Muchas gracias! Tu solicitud ha sido enviada con éxito. Te responderemos dentro de las próximas 24 horas hábiles.
+                        </div>
+                        <div id="form-error" class="hidden mt-4 p-4 rounded-xl bg-blush-100 border border-blush-300 text-gray-800 text-xs text-center font-medium">
+                            Hubo un inconveniente al enviar el formulario. Por favor intenta nuevamente o escríbenos directo por WhatsApp.
                         </div>
                     </div>
 
@@ -890,7 +993,7 @@
             <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-10">
                 
                 <div class="space-y-3 md:col-span-2">
-                    <span class="font-serif text-2xl font-bold text-white block">Espacio Armonía</span>
+                    <span class="font-serif text-2xl font-bold text-white block">Bienpsico</span>
                     <p class="text-sm text-botanical-100/90 leading-relaxed max-w-sm">
                         Psicoterapia Clínica Integrativa & Terapia Floral de Bach. Cuidando tu salud mental con respeto, evidencia y la gentileza de la naturaleza.
                     </p>
@@ -923,7 +1026,7 @@
             </div>
 
             <div class="border-t border-botanical-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-botanical-200 gap-4">
-                <p>© 2026 Espacio Armonía - Lic. Psicología Clínica & Terapia Floral. Todos los derechos reservados.</p>
+                <p>© 2026 Bienpsico - Lic. Psicología Clínica & Terapia Floral. Todos los derechos reservados.</p>
                 <div class="flex space-x-6 text-xs text-botanical-200">
                     <a href="#" class="hover:text-white underline transition">Aviso de Privacidad</a>
                     <a href="#" class="hover:text-white underline transition">Términos de Atención</a>

@@ -1,4 +1,4 @@
-# 🌿 Espacio Armonía | Presentación de Página Web
+# 🌿 Bienpsico | Presentación de Página Web
 ## Servicios de Psicología Clínica & Terapia Floral de Bach
 
 Bienvenida a la propuesta y desarrollo del sitio web para **servicios de Psicología Clínica complementada con Flores de Bach**.
