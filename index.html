@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bienpsico | Psicología Clínica Online para Adultos y Personas Mayores &amp; Flores de Bach</title>
-    <meta name="description" content="Psicología clínica online para adultos y personas mayores combinada con Terapia Floral de Bach. Acompañamiento en ansiedad, depresión, duelo y bienestar emocional en Chile y el mundo.">
+    <title>Bienpsico | Psicóloga Clínica Online en Chile (Adultos y Personas Mayores) &amp; Flores de Bach</title>
+    <meta name="description" content="Psicóloga clínica online en Chile para adultos y personas mayores y Terapia Floral de Bach. Ps. Luisa Cisternas Oyarzún (Reg. MINSAL 853768). Boleta reembolsable en Isapre.">
     <meta name="robots" content="index, follow">
-    <meta name="author" content="Bienpsico - Psicología Clínica y Terapia Floral">
+    <meta name="author" content="Ps. Luisa Cisternas Oyarzún - Bienpsico">
     <link rel="canonical" href="https://www.bienpsico.cl/">
     <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
 
@@ -36,10 +36,16 @@
           "@id": "https://www.bienpsico.cl/#organization",
           "name": "Bienpsico",
           "url": "https://www.bienpsico.cl/",
+          "logo": "https://www.bienpsico.cl/assets/favicon.svg",
           "image": "https://www.bienpsico.cl/assets/terapeuta.jpg",
-          "description": "Servicios de psicología clínica online para adultos y personas mayores integrados con Terapia Floral de Bach.",
+          "description": "Servicios de psicología clínica online en Chile para adultos y personas mayores integrados con Terapia Floral de Bach. Atención particular con boleta de honorarios reembolsable en Isapres.",
           "email": "mailto:luisa.cisternas@hotmail.com",
           "telephone": "+56977143110",
+          "currenciesAccepted": "CLP",
+          "paymentAccepted": "Transferencia bancaria",
+          "founder": {
+            "@id": "https://www.bienpsico.cl/#psicologa"
+          },
           "areaServed": {
             "@type": "Country",
             "name": "Chile"
@@ -48,7 +54,48 @@
           "serviceType": [
             "Psicología Clínica Online",
             "Psicoterapia para Adultos y Personas Mayores",
-            "Terapia Floral de Bach"
+            "Terapia Floral de Bach",
+            "Terapia Cognitivo-Conductual, Transpersonal y Narrativa"
+          ]
+        },
+        {
+          "@type": "Person",
+          "@id": "https://www.bienpsico.cl/#psicologa",
+          "name": "Luisa Cisternas Oyarzún",
+          "honorificPrefix": "Ps.",
+          "jobTitle": "Psicóloga Clínica y Terapeuta Floral de Bach",
+          "image": "https://www.bienpsico.cl/assets/terapeuta.jpg",
+          "url": "https://www.bienpsico.cl/#sobre-mi",
+          "worksFor": {
+            "@id": "https://www.bienpsico.cl/#organization"
+          },
+          "knowsAbout": [
+            "Psicología Clínica",
+            "Terapia Cognitivo-Conductual",
+            "Psicología Transpersonal",
+            "Terapia Narrativa",
+            "Psicogerontología y Personas Mayores",
+            "Terapia Floral de Edward Bach"
+          ],
+          "hasCredential": [
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Registro Nacional de Prestadores Individuales de Salud (MINSAL)",
+              "identifier": "853768",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Ministerio de Salud de Chile - Superintendencia de Salud"
+              }
+            },
+            {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "Terapeuta Floral Certificada",
+              "identifier": "954",
+              "recognizedBy": {
+                "@type": "Organization",
+                "name": "Asociación Gremial de Terapeutas Florales (AGTF)"
+              }
+            }
           ]
         },
         {
@@ -94,6 +141,14 @@
                 "@type": "Answer",
                 "text": "Cada sesión tiene una duración de 50 a 60 minutos. Lo habitual es comenzar con una frecuencia semanal o quincenal, y luego espaciar los encuentros conforme alcances estabilidad y autonomía emocional."
               }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuál es la modalidad de pago y ofrecen reembolso por Isapre?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Atendemos de manera particular y con reembolso en Isapres. El pago se realiza mediante transferencia bancaria antes de iniciar cada sesión, y se emite boleta de honorarios electrónica para que puedas gestionar tu reembolso en tu Isapre o seguro complementario de salud."
+              }
             }
           ]
         }
@@ -106,49 +161,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Tailwind CSS (CDN para prototipo y despliegue rápido y liviano) -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        botanical: {
-                            50: '#F4F7F4',
-                            100: '#E5EDE6',
-                            200: '#C7DAC9',
-                            300: '#9FBFA3',
-                            500: '#58815F',
-                            600: '#43694A',
-                            700: '#345239',
-                            800: '#273E2B',
-                            900: '#1D2E21',
-                            950: '#131F17'
-                        },
-                        sand: {
-                            50: '#FAF8F5',
-                            100: '#F3EFEA',
-                            200: '#E7DFD5',
-                            300: '#D5C7B5',
-                            500: '#A9947D',
-                            800: '#544637'
-                        },
-                        blush: {
-                            50: '#FDF7F8',
-                            100: '#F9ECEE',
-                            300: '#E8BFCA',
-                            500: '#B87D8E'
-                        }
-                    },
-                    fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-
+    <!-- CSS compilado ligero (reemplaza Tailwind CDN para máxima velocidad y SEO) -->
+    <link rel="stylesheet" href="tailwind.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-sand-50 text-gray-700 font-sans antialiased selection:bg-botanical-200 selection:text-botanical-900">
@@ -232,13 +246,16 @@
                     </div>
                     
                     <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-botanical-900 leading-[1.15] font-semibold">
+                        <span class="block font-sans text-xs sm:text-sm font-bold uppercase tracking-widest text-botanical-700 mb-3">
+                            Psicóloga Clínica Online en Chile &amp; Terapia con Flores de Bach
+                        </span>
                         Sana tu mente y <span class="italic text-botanical-600 font-normal">armoniza</span> tus emociones más profundas.
                     </h1>
 
                     <p class="text-base sm:text-lg text-gray-600 leading-relaxed max-w-2xl mx-auto lg:mx-0 font-light">
-                        Un espacio seguro, confidencial y sin desplazamientos.  Se combinan el rigor de la 
-                        <strong class="font-semibold text-gray-800">psicología clínica</strong> y equilibrio vibracional de las 
-                        <strong class="font-semibold text-gray-800">Flores de Bach</strong>. Acompañamiento en el proceso de depresión, ansiedad, duelo, autoestima, cambios de vida y búsqueda de paz interior.
+                        Un espacio seguro, confidencial y sin desplazamientos para <strong class="font-semibold text-gray-800">adultos y personas mayores</strong>. Se combinan el rigor de la 
+                        <strong class="font-semibold text-gray-800">psicología clínica</strong> y el equilibrio vibracional de las 
+                        <strong class="font-semibold text-gray-800">Flores de Bach</strong> en procesos de depresión, ansiedad, duelo, autoestima, cambios de vida y búsqueda de paz interior.
                     </p>
 
                     <!-- Beneficios directos -->
@@ -250,6 +267,10 @@
                         <span class="flex items-center gap-1.5 bg-white/80 px-3 py-2 rounded-lg border border-sand-200 shadow-sm">
                             <svg class="w-4 h-4 text-botanical-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
                             Sesiones Online
+                        </span>
+                        <span class="flex items-center gap-1.5 bg-white/80 px-3 py-2 rounded-lg border border-sand-200 shadow-sm">
+                            <svg class="w-4 h-4 text-botanical-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Reembolso Isapre y Particular
                         </span>
                     </div>
 
@@ -270,7 +291,8 @@
                         <!-- Marco estético con imagen y card flotante -->
                         <div class="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white">
                             <!-- Visual inspiracional de naturaleza / bienestar -->
-                            <div class="h-96 w-full bg-cover bg-center relative" style="background-image: url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?q=80&w=1200&auto=format&fit=crop');">
+                            <div class="h-96 w-full relative">
+                                <img src="assets/hero-armonia.jpg" alt="Bienestar emocional, psicología clínica online y terapia con Flores de Bach" width="800" height="504" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center">
                                 <div class="absolute inset-0 bg-gradient-to-t from-botanical-950/80 via-transparent to-transparent"></div>
                                 <div class="absolute bottom-6 left-6 right-6 text-white">
                                     <span class="text-xs uppercase font-semibold tracking-wider text-botanical-200">Equilibrio Holístico</span>
@@ -506,7 +528,7 @@
                 <!-- Imagen / Gráfico -->
                 <div class="relative order-2 lg:order-1">
                     <div class="rounded-3xl overflow-hidden shadow-xl border border-sand-200 bg-sand-50 p-3">
-                        <img src="https://images.unsplash.com/photo-1518531933037-91b2f5f229cc?q=80&w=1000&auto=format&fit=crop" alt="Flores y naturaleza" class="rounded-2xl w-full h-[450px] object-cover">
+                        <img src="assets/flores-bach.jpg" alt="Esencias naturales para Terapia con Flores de Bach en Bienpsico" width="800" height="900" loading="lazy" decoding="async" class="rounded-2xl w-full h-[450px] object-cover">
                     </div>
                     <!-- Tarjeta flotante con datos -->
                     <div class="absolute -bottom-6 right-6 bg-white p-5 rounded-2xl shadow-xl border border-sand-200 max-w-xs">
@@ -689,7 +711,7 @@
                 <!-- Foto Profesional Cálida -->
                 <div class="lg:col-span-5 relative">
                     <div class="relative mx-auto max-w-sm rounded-3xl overflow-hidden shadow-2xl border-4 border-white">
-                        <img src="assets/terapeuta.jpg" alt="Psicóloga Clínica y Terapeuta Floral" class="w-full h-[480px] object-cover object-top">
+                        <img src="assets/terapeuta.jpg" alt="Ps. Luisa Cisternas Oyarzún - Psicóloga Clínica Reg. MINSAL N° 853768 y Terapeuta Floral AGTF N° 954" width="797" height="1024" loading="lazy" decoding="async" class="w-full h-[480px] object-cover object-top">
                     </div>
                     <div class="absolute -bottom-4 left-4 bg-botanical-900 text-white px-5 py-3 rounded-2xl shadow-lg text-xs">
                         <span class="block font-semibold">Lic. Psicología Clínica - Reg.MINSAL N° 853768</span>
@@ -699,13 +721,13 @@
 
                 <!-- Biografía y Filosofía -->
                 <div class="lg:col-span-7 space-y-6">
-                    <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Tu Acompañante de Proceso</span>
+                    <span class="text-xs font-bold uppercase tracking-widest text-botanical-600">Ps. Luisa Cisternas Oyarzún • Tu Acompañante de Proceso</span>
                     <h2 class="font-serif text-3xl sm:text-4xl text-botanical-900 font-bold">
                         "Creo en una psicología compasiva que mira a la persona completa, no solo a sus síntomas."
                     </h2>
                     
                     <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
-                        Hola, bienvenido/a a este espacio. La formación y práctica en <strong>Psicología Clínica</strong>, me llevó a comprender que la mente racional no siempre puede calmar por sí sola las tormentas del corazón.
+                        Hola, soy la <strong>Ps. Luisa Cisternas Oyarzún</strong>, psicóloga clínica acreditada ante la Superintendencia de Salud (<strong>Reg. MINSAL N° 853768</strong>) y terapeuta floral certificada (<strong>Reg. AGTF N° 954</strong>). La formación y práctica en <strong>Psicología Clínica</strong> con adultos y personas mayores me llevó a comprender que la mente racional no siempre puede calmar por sí sola las tormentas del corazón.
                     </p>
                     <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
                         Descubrir la <strong>Terapia Floral de Edward Bach</strong> transformó mi forma de acompañar: descubrí una herramienta sutil, amorosa y profundamente efectiva para aliviar los nudos emocionales que la palabra a veces tarda en desatar.
@@ -854,6 +876,17 @@
                     </div>
                 </div>
 
+                <!-- FAQ 6 -->
+                <div class="bg-white rounded-xl border border-sand-200 overflow-hidden shadow-sm">
+                    <button class="faq-question w-full px-6 py-4 text-left font-serif text-base font-semibold text-gray-900 flex justify-between items-center hover:bg-sand-50 transition">
+                        <span>¿Cuál es la modalidad de pago y ofrecen reembolso por Isapre?</span>
+                        <span class="faq-icon text-botanical-600 font-bold text-xl">+</span>
+                    </button>
+                    <div class="faq-answer px-6 pb-4 text-xs sm:text-sm text-gray-600 hidden leading-relaxed border-t border-sand-100 pt-3">
+                        Atendemos de manera particular y con reembolso en Isapres. El pago se realiza mediante transferencia bancaria antes de iniciar cada sesión, y se emite boleta de honorarios electrónica para que puedas gestionar tu reembolso en tu Isapre o seguro complementario de salud.
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
@@ -998,7 +1031,7 @@
                         Psicoterapia Clínica Integrativa & Terapia Floral de Bach. Cuidando tu salud mental con respeto, evidencia y la gentileza de la naturaleza.
                     </p>
                     <p class="text-xs text-botanical-200">
-                        Atención clínica con registro y matrícula profesional habilitante.
+                        Ps. Luisa Cisternas Oyarzún • Reg. MINSAL N° 853768 • Terapeuta Floral Reg. AGTF N° 954
                     </p>
                 </div>
 
@@ -1026,7 +1059,7 @@
             </div>
 
             <div class="border-t border-botanical-800 pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-botanical-200 gap-4">
-                <p>© 2026 Bienpsico - Lic. Psicología Clínica & Terapia Floral. Todos los derechos reservados.</p>
+                <p>© 2027 Bienpsico - Ps. Luisa Cisternas Oyarzún | Psicología Clínica &amp; Terapia Floral. Todos los derechos reservados.</p>
                 <div class="flex space-x-6 text-xs text-botanical-200">
                     <a href="#" class="hover:text-white underline transition">Aviso de Privacidad</a>
                     <a href="#" class="hover:text-white underline transition">Términos de Atención</a>
@@ -1050,7 +1083,7 @@
     </a>
 
     <!-- SCRIPT PRINCIPAL -->
-    <script src="script.js"></script>
+    <script src="script.js" defer></script>
 </body>
 </html>
 
